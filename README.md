@@ -34,4 +34,4 @@ Este é um projeto simples de sistema de gerenciamento de biblioteca desenvolvid
 
 2. Coloque os arquivos na pasta htdocs (XAMPP) ou equivalente.
 3. Inicie o servidor local.
-4. Acesse http://localhost/CRUD-PHP-BIBLIOTECA/index.php no navegador.
+4. Acesse http://localhost/CRUD_PHP_BIBLIOTECA/index.php no navegador.
